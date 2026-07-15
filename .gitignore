@@ -1,0 +1,28 @@
+# Generated / temp
+*.pdf
+*_preview.png
+pv*.png
+chk*.png
+_test_*
+_measure.html
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Personal — never commit real resume data into this skill repo
+*resume*.md
+*resume*.html
+*简历*
+*求职信*
+!templates/resume.html
+!templates/cover-letter.html
+!README.md

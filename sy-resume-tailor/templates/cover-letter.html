@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!--
+  Cover-letter template — Resume Tailor Skill
+  占位符 [[...]]，替换成真实内容。配色改 :root 的 --accent。
+  边距在 @page，用 pdf_tools.render() 渲染。示例为虚构内容，交付前替换。
+  结构建议（4 段）：命中关键词开场 → 最对口硬经验 → 差异化 → 为何契合此团队/项目。
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  :root { --accent: #b8322d; }
+  @page { size: A4; margin: 18mm 22mm; }       /* 信件比简历留白更多 */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    font-family: "Segoe UI", "Microsoft YaHei", "微软雅黑", sans-serif;
+    color: #1a1a1a; font-size: 10.6pt; line-height: 1.62;
+  }
+  .name { font-size: 21pt; font-weight: 700; letter-spacing: 1px; color: #111; }
+  .name span { font-size: 12pt; font-weight: 400; color: #888; }
+  .role { font-size: 10.4pt; font-weight: 600; color: var(--accent); margin-top: 3px; letter-spacing: 0.3px; }
+  .contact {
+    font-size: 9pt; color: #666; margin-top: 5px;
+    padding-bottom: 8px; border-bottom: 2px solid #1a1a1a;
+  }
+  .contact span { color: var(--accent); margin: 0 6px; }
+  .rule { border: 0; margin: 0 0 16px 0; }
+  p { margin-bottom: 11px; }
+  p b { color: #111; font-weight: 700; }
+  i { font-style: italic; }
+  .sign { margin-top: 6px; }
+  .sign .who { font-weight: 700; color: #111; }
+  .sign .info { font-size: 9pt; color: #666; margin-top: 2px; }
+</style>
+</head>
+<body>
+  <div class="name">[[FULL NAME]] <span>([[name in other script, optional]])</span></div>
+  <div class="role">[[POSITIONING LINE]]</div>
+  <div class="contact">[[PHONE]] <span>|</span> [[EMAIL]] <span>|</span> Re: [[Job title you're applying for]]</div>
+  <hr class="rule">
+
+  <p>Dear [[Hiring Manager name — or team, if unknown]],</p>
+
+  <p>[[Opening: state the role, then land the JD's core keywords in one or two sentences — what you've spent your career doing that this role asks for.]]</p>
+
+  <p><b>[[Lead: your most direct/relevant experience.]]</b> [[2-3 concrete examples that map 1:1 to the JD's required qualifications, named products/results.]]</p>
+
+  <p><b>[[Lead: your differentiator.]]</b> [[What sets you apart from other candidates for this specific role.]]</p>
+
+  <p><b>[[Lead: why this team/product.]]</b> [[Tie your background to what makes this particular role a fit — culture, stage, mission.]]</p>
+
+  <p>[[Close: language/logistics fit + a warm invitation to talk.]]</p>
+
+  <div class="sign">
+    <p style="margin-bottom:4px;">Best regards,</p>
+    <div class="who">[[FULL NAME]]</div>
+    <div class="info">[[PHONE]] | [[EMAIL]]</div>
+  </div>
+</body>
+</html>
